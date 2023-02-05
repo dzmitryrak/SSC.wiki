@@ -1,6 +1,6 @@
 ## Task branches live according to the scheme
 
-![image](https://user-images.githubusercontent.com/98875282/213865104-fc75dfc8-149f-47d6-bc5a-8491a72fbf5c.png)
+![image](https://user-images.githubusercontent.com/98875282/216845691-08b02d52-d611-4760-8fd5-163821ee8d27.png)
 
 ## Commit messages
 While committing everyone should evaluate the changes being added and prefix one of three labels to the beginning of the commit name:
